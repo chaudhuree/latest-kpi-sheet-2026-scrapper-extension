@@ -1,0 +1,60 @@
+body {
+  width: 300px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+p {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+#extractBtn {
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+}
+
+#extractBtn:hover {
+  background-color: #3367d6;
+}
+
+#extractBtn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 12px;
+  font-size: 12px;
+  min-height: 20px;
+}
+
+.status.success {
+  color: #0f9d58;
+}
+
+.status.error {
+  color: #d93025;
+}
+
+.status.loading {
+  color: #f4b400;
+}

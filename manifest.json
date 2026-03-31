@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Google Sheet Data Extractor",
+  "version": "1.0",
+  "description": "Extract completed and delivered orders from Google Sheets",
+  "permissions": [
+    "activeTab",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://docs.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://docs.google.com/spreadsheets/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Extract Sheet Data"
+  }
+}
